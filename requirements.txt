@@ -1,0 +1,8 @@
+streamlit
+numpy
+pillow
+tensorflow
+opencv-python-headless
+scipy
+rembg
+onnxruntime
